@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋 I'm Khalid Sudrajat
 
-<!--
-**bowwsudrajat/bowwsudrajat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer with 9+ years of experience building responsive, scalable, and user-friendly web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,materialui,ember,nodejs,git,github,figma,vite,vercel)](https://skillicons.dev)
+
+---
+
+## 📫 Contact
+
+Email: bowwsudrajat@gmail.com/kholidsudrajat@gmail.com
+
+LinkedIn:
+https://linkedin.com/in/kholidsudrajat
