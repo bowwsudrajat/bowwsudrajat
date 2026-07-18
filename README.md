@@ -1,6 +1,6 @@
 # Hi 👋 I'm Khalid Sudrajat
 
-Frontend Developer with 9+ years of experience building responsive, scalable, and user-friendly web applications.
+Frontend Developer passionate about building responsive, scalable, and user-friendly web applications.
 
 ---
 
